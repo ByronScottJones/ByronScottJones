@@ -1,5 +1,5 @@
 # Hi, I'm Byron Scott Jones
-![Byron Scott Jones](assets/ByronScottJones.jpg "Bender - Bite My Shiny Metal Ass")
+<img src="assets/ByronScottJones.jpg" alt="Byron Scott Jones" width="300">
 
 I'm a software engineer who enjoys building practical tools, exploring new
 technologies, and finding ways to make development more effective. My projects
