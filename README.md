@@ -1,4 +1,5 @@
-# Hi, I'm Byron Scott Jones 👋
+# Hi, I'm Byron Scott Jones
+![Byron Scott Jones](assets/ByronScottJones.jpg "Bender - Bite My Shiny Metal Ass")
 
 I'm a software engineer who enjoys building practical tools, exploring new
 technologies, and finding ways to make development more effective. My projects
@@ -38,4 +39,4 @@ If you don't like AI, you are welcome to not use my application.
 If you do not like that *I* use AI, **tough**.
 In the words of Bender:
 
-![Bender](https://raw.githubusercontent.com/ByronScottJones/magic-mac-menubar/main/assets/Byron-Bender-Bite-thumb.jpg "Bender - Bite My Shiny Metal Ass")
+![Byron and Bender](assets/Byron-Bender-Bite-thumb.jpg "Bender - Bite My Shiny Metal Ass")
